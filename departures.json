@@ -1,0 +1,282 @@
+{
+  "serviceStart": "08:00",
+  "serviceEnd": "19:00",
+  "routes": [
+    {
+      "line": "34",
+      "type": "Trolejbus",
+      "color": "#8b5a3c",
+      "colorName": "Hnědá",
+      "directions": [
+        {
+          "destination": "Hlavná stanica",
+          "firstDeparture": "08:00",
+          "stops": [
+            {
+              "name": "Fabriky",
+              "minutes": 0
+            },
+            {
+              "name": "Štefana Baniča",
+              "minutes": 0.5
+            },
+            {
+              "name": "Clementisova",
+              "minutes": 0.5
+            },
+            {
+              "name": "Priekopnicka",
+              "minutes": 1.5
+            },
+            {
+              "name": "Stanica Staré Mesto",
+              "minutes": 1.5
+            },
+            {
+              "name": "Bajzovo námestie",
+              "minutes": 1
+            },
+            {
+              "name": "Starý Majer",
+              "minutes": 1
+            },
+            {
+              "name": "Hlavná stanica",
+              "minutes": 1
+            }
+          ]
+        },
+        {
+          "destination": "Fabriky",
+          "firstDeparture": "08:02",
+          "stops": [
+            {
+              "name": "Hlavná stanica",
+              "minutes": 0
+            },
+            {
+              "name": "Starý Majer",
+              "minutes": 1
+            },
+            {
+              "name": "Bajzovo námestie",
+              "minutes": 1
+            },
+            {
+              "name": "Stanica Staré Mesto",
+              "minutes": 1
+            },
+            {
+              "name": "Priekopnicka",
+              "minutes": 2
+            },
+            {
+              "name": "Clementisova",
+              "minutes": 0.5
+            },
+            {
+              "name": "Armádna",
+              "minutes": 0.5
+            },
+            {
+              "name": "Fabriky",
+              "minutes": 1
+            }
+          ]
+        }
+      ],
+      "interval": 10
+    },
+    {
+      "line": "37",
+      "type": "Trolejbus",
+      "color": "#e78ab5",
+      "colorName": "Růžová",
+      "directions": [
+        {
+          "destination": "Stanica Staré Mesto",
+          "firstDeparture": "08:00",
+          "stops": [
+            {
+              "name": "Letisko",
+              "minutes": 0
+            },
+            {
+              "name": "Malohradská",
+              "minutes": 2
+            },
+            {
+              "name": "Mincovňa",
+              "minutes": 0.5
+            },
+            {
+              "name": "Rezbárska",
+              "minutes": 1.5
+            },
+            {
+              "name": "Galéria",
+              "minutes": 1
+            },
+            {
+              "name": "Stanica Staré Mesto",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "destination": "Letisko",
+          "firstDeparture": "08:02",
+          "stops": [
+            {
+              "name": "Stanica Staré Mesto",
+              "minutes": 0
+            },
+            {
+              "name": "Galéria",
+              "minutes": 2.5
+            },
+            {
+              "name": "Rezbárska",
+              "minutes": 0.5
+            },
+            {
+              "name": "Mincovňa",
+              "minutes": 1
+            },
+            {
+              "name": "Malohradská",
+              "minutes": 1.5
+            },
+            {
+              "name": "Letisko",
+              "minutes": 2.5
+            }
+          ]
+        }
+      ],
+      "interval": 15
+    },
+    {
+      "line": "47",
+      "type": "Trolejbus",
+      "color": "#75c9e8",
+      "colorName": "Světle modrá",
+      "directions": [
+        {
+          "destination": "Mestský park",
+          "firstDeparture": "08:01",
+          "stops": [
+            {
+              "name": "Fabriky",
+              "minutes": 0
+            },
+            {
+              "name": "Armádna",
+              "minutes": 1
+            },
+            {
+              "name": "Clementisova",
+              "minutes": 0.5
+            },
+            {
+              "name": "Priekopnicka",
+              "minutes": 0.5
+            },
+            {
+              "name": "Galéria",
+              "minutes": 1
+            },
+            {
+              "name": "Rezbárska",
+              "minutes": 1
+            },
+            {
+              "name": "Mestský park",
+              "minutes": 2
+            }
+          ]
+        },
+        {
+          "destination": "Fabriky",
+          "firstDeparture": "08:07",
+          "stops": [
+            {
+              "name": "Mestský park",
+              "minutes": 0
+            },
+            {
+              "name": "Rezbárska",
+              "minutes": 2
+            },
+            {
+              "name": "Galéria",
+              "minutes": 0.5
+            },
+            {
+              "name": "Priekopnicka",
+              "minutes": 0.5
+            },
+            {
+              "name": "Clementisova",
+              "minutes": 1
+            },
+            {
+              "name": "Armádna",
+              "minutes": 1
+            },
+            {
+              "name": "Fabriky",
+              "minutes": 1
+            }
+          ]
+        }
+      ],
+      "interval": 8
+    },
+    {
+      "line": "73",
+      "type": "Autobus",
+      "color": "#9bd66b",
+      "colorName": "Světle zelená",
+      "directions": [
+        {
+          "destination": "Letisko",
+          "firstDeparture": "08:17",
+          "stops": [
+            {
+              "name": "Hlavná stanica",
+              "minutes": 0
+            },
+            {
+              "name": "Tehelné Mýto",
+              "minutes": 1
+            },
+            {
+              "name": "Letisko",
+              "minutes": 3
+            }
+          ]
+        },
+        {
+          "destination": "Hlavná stanica",
+          "firstDeparture": "08:04",
+          "stops": [
+            {
+              "name": "Letisko",
+              "minutes": 0
+            },
+            {
+              "name": "Tehelné Mýto",
+              "minutes": 2.5
+            },
+            {
+              "name": "Hlavná stanica",
+              "minutes": 1.5
+            }
+          ]
+        }
+      ],
+      "interval": 20
+    }
+  ]
+}

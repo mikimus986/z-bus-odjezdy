@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111820">
+  <title>Z-BUS | Odjezdy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">Z</div><div><strong>Z-BUS</strong><span>INFORMAČNÍ SYSTÉM</span></div></div>
+    <div class="live"><i></i> ONLINE <span id="clock">--:--:--</span></div>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">MĚSTSKÁ DOPRAVA</p>
+        <h1>Odjezdy</h1>
+        <p class="sub">Přehled spojů ze všech zastávek</p>
+      </div>
+      <div class="service"><span>PROVOZ LINEK</span><strong>08:00–19:00</strong></div>
+    </section>
+
+    <section class="selector panel">
+      <label for="stopSelect">Vyberte zastávku</label>
+      <div class="select-wrap"><select id="stopSelect"><option value="">Načítání zastávek…</option></select><span>⌄</span></div>
+      <div class="filters" role="group" aria-label="Typ dopravy">
+        <button class="filter active" data-filter="Vše">Vše</button>
+        <button class="filter" data-filter="Trolejbus">Trolejbusy</button>
+        <button class="filter" data-filter="Autobus">Autobusy</button>
+      </div>
+    </section>
+
+    <section class="departures panel">
+      <div class="section-head">
+        <div><p class="eyebrow">ODJEZDNÍ TABULE</p><h2 id="selectedStop">Vyberte zastávku</h2></div>
+        <span class="updated" id="updated">Aktualizace průběžně</span>
+      </div>
+      <div class="table-head"><span>LINKA</span><span>SMĚR</span><span>ODJEZD</span><span>ZA</span></div>
+      <div id="departureList" class="departure-list">
+        <div class="empty">Načítám jízdní řády…</div>
+      </div>
+      <div id="emptyState" class="empty hidden">Z této zastávky nejsou pro zvolený typ dopravy žádné spoje.</div>
+    </section>
+
+    <section class="legend">
+      <span><i class="dot trolley"></i> Trolejbus</span>
+      <span><i class="dot bus"></i> Autobus</span>
+      <span>Časy jsou vypočítány z jízdních dob mezi zastávkami.</span>
+    </section>
+    <footer>Údaje jízdního řádu jsou spravovány v souboru <code>departures.json</code>.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

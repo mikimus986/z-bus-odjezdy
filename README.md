@@ -14,3 +14,5 @@ Všechny linky, barvy, intervaly, první odjezdy a jízdní doby jsou v `departu
 Interval se počítá od prvního odjezdu každého směru. Provozní okno 08:00–19:00 určuje poslední odjezd z výchozí konečné; spoje, které už vyjely, se zobrazí i při pozdějším průjezdu mezilehlou zastávkou.
 
 Web počítá časy v mezilehlých zastávkách jako součet jízdních dob. Pobyt na zastávkách není zadán, proto se nepřičítá.
+
+Na každé zastávce se zobrazí nejvýše 10 nejbližších budoucích odjezdů. Spoje, které na dané zastávce končí, se nezobrazují.

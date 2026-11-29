@@ -31,9 +31,10 @@ function buildDepartures(stopName) {
       for (let i = 0; i < direction.stops.length; i++) {
         const stop = direction.stops[i];
         if (i > 0) elapsed += stop.minutes;
-        if (stop.name === stopName) {
+        // Zastávka na konci směru se nezobrazuje – spoj tam svou jízdu končí.
+        if (stop.name === stopName && i < direction.stops.length - 1) {
           const first = toMinutes(direction.firstDeparture);
-          // Interval applies to departures from the direction's starting terminal.
+          // Interval se počítá od prvního odjezdu z výchozí konečné.
           for (let start = first; start <= serviceEnd; start += route.interval) {
             rows.push({
               line: route.line,
@@ -66,11 +67,14 @@ function render() {
     emptyState.classList.remove("hidden");
     return;
   }
-  const rows = buildDepartures(stop);
+  const now = currentMinutes();
+  // Zobrazit pouze budoucí odjezdy a maximálně 10 nejbližších.
+  const rows = buildDepartures(stop)
+    .filter(row => row.time >= now - 0.02)
+    .slice(0, 10);
   departureList.innerHTML = "";
   emptyState.classList.toggle("hidden", rows.length > 0);
 
-  const now = currentMinutes();
   for (const row of rows) {
     const item = document.createElement("div");
     item.className = "departure-row";
